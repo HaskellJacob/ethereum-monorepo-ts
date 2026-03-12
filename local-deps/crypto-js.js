@@ -1,0 +1,1 @@
+module.exports = require('../deps/crypto-js-4.1.1/node_modules/crypto-js/index');

@@ -1,0 +1,30 @@
+[
+  {
+    "network": "bscscan.com",
+    "address": "0xe984FaD5faE314550352291EB8e3E9C4e0ce0c78",
+    "owner": "0x9c109582B553D73665C8Ec7Fc3c911F3c66ADa4c",
+    "name": "Green-X Corp Platform Token V0",
+    "symbol": "GX"
+  },
+  {
+    "network": "testnet.bscscan.com",
+    "address": "0xf551bbda25a719a1f44e05f83276489ff753e2c5",
+    "owner": "0x335E85277255D14f8742af46eF0955DeC5071d36",
+    "name": "Green-X Corp Platform Token V1",
+    "symbol": "GX"
+  },
+  {
+    "network": "testnet.bscscan.com",
+    "address": "0x67b53a667eA944dD874976177c1F3f6E93961C1D",
+    "owner": "0x335E85277255D14f8742af46eF0955DeC5071d36",
+    "name": "Green-X Corp Platform Token",
+    "symbol": "GX"
+  },
+  {
+    "network": "bscscan.com",
+    "address": "0xB06eBB50CC1f1Bdf498BE77b93EF91065E976117",
+    "owner": "0x9c109582B553D73665C8Ec7Fc3c911F3c66ADa4c",
+    "name": "Green-X Corp Platform Token",
+    "symbol": "GX"
+  }
+]

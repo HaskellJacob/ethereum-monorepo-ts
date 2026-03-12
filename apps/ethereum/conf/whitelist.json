@@ -1,0 +1,11 @@
+{
+  "rpcProviderUrl": "http://127.0.0.1:7545",
+  "privateKeySender": "",
+  "addressToken": "0x66267cf8b885C7dA21b30739806F0adf9ADDeD3A",
+  "minConfirmationCount": 1,
+  "minBatchSize": 2,
+  "maxBatchSize": 4,
+  "blobpathsInput": [
+    "whitelist.csv"
+  ] 
+}

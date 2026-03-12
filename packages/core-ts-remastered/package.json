@@ -1,0 +1,20 @@
+{
+  "name": "signature",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "src": "yarn src-lib && yarn src-core",
+    "src-lib": "rimraf \"node_modules/lib\" && mklink /J \"node_modules/lib\" \"src\"",
+    "src-core": "rimraf \"node_modules/@jacob-haskell-curry/core\" && mklink /J \"node_modules/@jacob-haskell-curry/core\" \"src\"",
+    "dist": "yarn dist-lib && yarn dist-core",
+    "dist-lib": "rimraf \"node_modules/lib\" && mklink /J \"node_modules/lib\" \"dist\"",
+    "dist-core": "rimraf \"node_modules/@jacob-haskell-curry/core\" && mklink /J \"node_modules/@jacob-haskell-curry/core\" \"dist\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

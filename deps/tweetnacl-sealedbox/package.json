@@ -1,0 +1,8 @@
+{
+  "name": "tweetnacl-sealedbox",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "dependencies": {
+    "tweetnacl": "1.0.3"
+  }
+}

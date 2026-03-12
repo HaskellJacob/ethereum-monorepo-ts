@@ -1,0 +1,9 @@
+[
+  {
+    "network": "https://testnet.bscscan.com/",
+    "contracts": {
+      "DIGauImplementationV2": "0x3b0e9d38bca65a0914eb51706f8279a06efeb824",
+      "AdminUpgradeabilityProxy": "0x719e35942878ef69291b7217f95a445d05e72d8d"
+    }
+  }
+]

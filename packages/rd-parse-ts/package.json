@@ -1,0 +1,16 @@
+{
+  "name": "rd-parse",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "src": "rimraf \"node_modules/lib\" && mklink /J \"node_modules/lib\" \"src\"",
+    "dist": "rimraf \"node_modules/lib\" && mklink /J \"node_modules/lib\" \"dist\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

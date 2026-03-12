@@ -1,0 +1,6 @@
+{
+  "name": "js-polyfill",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "dependencies": {}
+}

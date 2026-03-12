@@ -1,0 +1,17 @@
+{
+  "name": "ethereum-remastered",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "src": "yarn src-lib && yarn src-ethereum",
+    "src-lib": "rimraf \"node_modules/lib\" && mklink /J \"node_modules/lib\" \"src\"",
+    "src-ethereum": "rimraf \"node_modules/@jacob-haskell-curry/ethereum\" && mklink /J \"node_modules/@jacob-haskell-curry/ethereum\" \"src\"",
+    "dist": "yarn dist-lib && yarn dist-ethereum",
+    "dist-lib": "rimraf \"node_modules/lib\" && mklink /J \"node_modules/lib\" \"dist\"",
+    "dist-ethereum": "rimraf \"node_modules/@jacob-haskell-curry/ethereum\" && mklink /J \"node_modules/@jacob-haskell-curry/ethereum\" \"dist\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

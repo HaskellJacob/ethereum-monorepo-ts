@@ -1,0 +1,7 @@
+- [algorithms](./packages/core-ts/)
+- [algorithms](./packages/core-ts-remastered/)
+- [recursive descent parser](./packages/rd-parse-ts/)
+- [recursive descent parser](./packages/rd-parse-ts-remastered/)
+- [ethereum application](./apps/ethereum/)
+- [ethereum application](./apps/ethereum-raw/)
+- [ethereum application](./apps/ethereum-remastered/)

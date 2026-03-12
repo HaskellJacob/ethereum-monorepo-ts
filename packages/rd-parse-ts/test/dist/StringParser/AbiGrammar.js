@@ -1,0 +1,14 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+var Grammar_1 = require("lib/StringParser/Grammar");
+var Rule_1 = require("lib/StringParser/Rule");
+var Char = Rule_1.Rule.Char, NotChar = Rule_1.Rule.NotChar, EOF = Rule_1.Rule.EOF, Terminator = Rule_1.Rule.Terminator, Optional = Rule_1.Rule.Optional, Any = Rule_1.Rule.Any, All = Rule_1.Rule.All, Capture = Rule_1.Rule.Capture, Before = Rule_1.Rule.Before, After = Rule_1.Rule.After, Plus = Rule_1.Rule.Plus, Star = Rule_1.Rule.Star, Ignore = Rule_1.Rule.Ignore, GlobalIgnore = Rule_1.Rule.GlobalIgnore, Constant = Rule_1.Rule.Constant;
+var Space = Plus(Char(" \t\n\r"));
+var dummyPattern0 = '_dummytag0_';
+var dummyPattern1 = '_dummytag1_';
+var DummyTag0 = Plus(Constant(dummyPattern0));
+var DummyTag1 = Plus(Constant(dummyPattern1));
+var Placeholder = (Rule_1.Rule.new('Placeholder', function (text, state, $) { return ([text, state, $]); }));
+var str = "(\n".concat(dummyPattern0).concat(dummyPattern0, "\n  (address,(string,(bytes ").concat(dummyPattern0, "[],  string[33][51][123],(address,(bytes,string,))[][][])),bytes,(address),(),((string,(bytes))[3][111]))\n)");
+var ast = (Rule_1.Rule.parse(GlobalIgnore(Any(Space, DummyTag0, DummyTag1))(All(Char('('), Grammar_1.Grammar.Abi, Char(')'))), str, null));
+console.log(JSON.stringify(ast, null, 2));

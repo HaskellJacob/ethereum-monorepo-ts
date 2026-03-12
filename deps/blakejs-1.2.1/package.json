@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "tweetnacl-sealedbox-js": "1.2.0"
+  }
+}

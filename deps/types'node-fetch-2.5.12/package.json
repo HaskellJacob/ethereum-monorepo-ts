@@ -1,0 +1,15 @@
+{
+  "name": "@types/node-fetch",
+  "version": "2.5.12",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/node-fetch": "2.5.12"
+  }
+}

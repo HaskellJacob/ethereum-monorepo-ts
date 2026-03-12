@@ -1,0 +1,32 @@
+{
+  "type": "module",
+  "scripts": {
+    "test": "find tests -type f -name '*.spec.js' -exec echo \\# utap-src:{} \\; -exec node {} \\; | utap"
+  },
+  "devDependencies": {
+    "utap": "^0.1.2"
+  },
+  "name": "tinyx",
+  "description": "Tiny state manager",
+  "version": "2.2.0",
+  "main": "tx.js",
+  "module": "tx.js",
+  "types": "tx.d.ts",
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dmaevsky/tinyx.git"
+  },
+  "keywords": [
+    "state",
+    "manager",
+    "js",
+    "immutable"
+  ],
+  "author": "Dmitry Maevsky",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/dmaevsky/tinyx/issues"
+  },
+  "homepage": "https://github.com/dmaevsky/tinyx#readme"
+}

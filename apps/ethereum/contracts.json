@@ -1,0 +1,23 @@
+[
+  {
+    "eth.mainnet": [
+      {
+        "identifier": "TS1",
+        "details": {
+          "contract": "0xf5054CB3723eF0811b535209343bC88e07F26dA9",
+          "owner": "0x0490cb080aFbC798C0882B65e3cAF02C73f82B26"
+        }
+      }
+    ],
+    "eth.goerli": [
+      {
+        "identifier": "ERC721",
+        "details": {
+          "contract": "0x4B8217aA5205f84D04DA0BF824D79e2a15221622",
+          "owner": "0x0490cb080aFbC798C0882B65e3cAF02C73f82B26",
+          "signer": "0x0490cb080aFbC798C0882B65e3cAF02C73f82B26"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,40 @@
+type Key = string | number | symbol;
+interface Inheritance<TInterface extends {} = {}, TKeys extends Key = never> {
+
+}
+declare namespace Inheritance {
+  type TInterface<TInteritance> = TInteritance extends Inheritance<infer TInterface, any> ? TInterface : never;
+  type TKeys<TInteritance> = TInteritance extends Inheritance<any, infer TKeys> ? TKeys : never;
+}
+type Cast<A, B> = A extends B ? A : B;
+
+const Symbol0 = Symbol('');
+const Symbol1 = Symbol('');
+interface A {
+  a: 1;
+  a0: 3;
+  [Symbol0]: undefined;
+}
+interface B {
+  b: 2;
+  a1: 2;
+  [Symbol1]: undefined;
+}
+interface C extends B {
+  c: 3;
+}
+interface D extends C {
+  d: 4;
+}
+type Inherit<TInheritance extends Inheritance, TInterface extends {}> = (
+  TInheritance extends never ?
+  never :
+  Inheritance.TKeys<TInheritance> & keyof TInterface extends never ?
+  Inheritance<Inheritance.TInterface<TInheritance> & TInterface, Inheritance.TKeys<TInheritance> | keyof TInterface> :
+  never
+);
+type I = Inheritance;
+type I0 = Inherit<I, A>;;
+type I1 = Inherit<I0, B>;
+type I2 = Inherit<I1, D>;
+type s = Omit<C, keyof B>

@@ -1,0 +1,20 @@
+{
+  "name": "@jacob-haskell-curry/rd-parse",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "src": "yarn src-lib && yarn src-rd-parse",
+    "src-lib": "rimraf \"node_modules/lib\" && mklink /J \"node_modules/lib\" \"src\"",
+    "src-rd-parse": "rimraf \"node_modules/@jacob-haskell-curry/rd-parse\" && mklink /J \"node_modules/@jacob-haskell-curry/rd-parse\" \"src\"",
+    "dist": "yarn dist-lib && yarn dist-rd-parse",
+    "dist-lib": "rimraf \"node_modules/lib\" && mklink /J \"node_modules/lib\" \"dist\"",
+    "dist-rd-parse": "rimraf \"node_modules/@jacob-haskell-curry/rd-parse\" && mklink /J \"node_modules/@jacob-haskell-curry/rd-parse\" \"dist\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

@@ -1,0 +1,227 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+var lib_1 = require("lib");
+var Test_1 = require("@packages/unit-test/Test");
+var Array = (function () {
+    var Array = lib_1.DS.Array.clone().clone();
+    Array = lib_1.DS.Array.hof.map(function (_) { return (console.log('ES6---------'), _); })(Array);
+    Array = Array.clone().clone();
+    return Array;
+})();
+var Array0 = Array.clone().ES6;
+/*let Array0 = DS5.ArrayProxy<number>().clone();
+//let Array = Array0.clone();
+Array0 = DS5.Array.map<number>(_ => (console.log('yo---------'),_))(Array0);
+let Array = Array0.clone();*/
+new Test_1.Test()('Vector', function (_) {
+    var array0 = new Array0([1, 3, 5]);
+    var array1 = array0.slice();
+    _.log("array0: ".concat(array0));
+    _.log("array1: ".concat(array1));
+    _.assert(array0.equal(array1), "array0 \"".concat(array0, "\" and array1 \"").concat(array1, "\" are not equal."));
+    _.test('array0.push_(9, 11, 13)', function (_) {
+        array0.push(7);
+        var num0 = array0.push(9, 11, 13);
+        _.assert(num0 == 3, "num0 is not equal to 3");
+        _.guard(function () {
+            _.log("array0: ".concat(array0));
+            _.log("array1: ".concat(array1));
+        });
+        _.test('array1.push_(7, 9)', function (_) {
+            var num0 = array1.push(7, 9);
+            _.assert(num0 == 2, "num0 is not equal to 2");
+            _.log("array0: ".concat(array0));
+            _.log("array1: ".concat(array1));
+        });
+    });
+    var array2 = array0.map(function (_) { return _; });
+    _.log("array2: ".concat(array2));
+    _.assert(array2.equal(new Array([1, 3, 5, 7, 9, 11, 13])), "array2 should equal \"".concat([1, 3, 5, 7, 9, 11, 13], "\"."));
+    _.test('vector3 = array2.splice(1, 1)', function (_) {
+        var vector3 = array2.splice(1, 1);
+        _.log("array0: ".concat(array0));
+        _.log("array1: ".concat(array1));
+        _.log("array2: ".concat(array2));
+        _.log("vector3: ".concat(vector3));
+        _.assert(array2.equal(new Array([1, 5, 7, 9, 11, 13])), "array2 should equal \"".concat([1, 5, 7, 9, 11, 13], "\"."));
+        _.assert(vector3.equal(new Array([3])), "vector3 should equal \"".concat([3], "\"."));
+    });
+    array2 = array0.map(function (_) { return _; });
+    _.assert(array2.equal(new Array([1, 3, 5, 7, 9, 11, 13])), "array2 should equal \"".concat([1, 3, 5, 7, 9, 11, 13], "\"."));
+    _.log("array2: ".concat(array2));
+    _.test('vector3 = array2.splice(1, 1, -1, -3)', function (_) {
+        var array2 = array0.map(function (_) { return _; });
+        var vector3 = array2.splice(1, 1, -1, -3);
+        _.log("array0: ".concat(array0));
+        _.log("array1: ".concat(array1));
+        _.log("array2: ".concat(array2));
+        _.log("vector3: ".concat(vector3));
+        _.assert(array2.equal(new Array([1, -1, -3, 5, 7, 9, 11, 13])), "array2 should equal \"".concat([1, -1, -3, 5, 7, 9, 11, 13], "\"."));
+        _.assert(vector3.equal(new Array([3])), "vector3 should equal \"".concat([3], "\"."));
+    });
+    array2 = array0.map(function (_) { return _; });
+    _.assert(array2.equal(new Array([1, 3, 5, 7, 9, 11, 13])), "array2 should equal \"".concat([1, 3, 5, 7, 9, 11, 13], "\"."));
+    _.log("array2: ".concat(array2));
+    _.test('vector3 = array2.splice(1, 3, -11, -33)', function (_) {
+        var array2 = array0.map(function (_) { return _; });
+        var vector3 = array2.splice(1, 3, -11, -33);
+        _.log("array0: ".concat(array0));
+        _.log("array1: ".concat(array1));
+        _.log("array2: ".concat(array2));
+        _.log("vector3: ".concat(vector3));
+        _.assert(array2.equal(new Array([1, -11, -33, 9, 11, 13])), "array2 should equal \"".concat([1, -11, -33, 9, 11, 13], "\"."));
+        _.assert(vector3.equal(new Array([3, 5, 7])), "vector3 should equal \"".concat([3, 5, 7], "\"."));
+    });
+    array2 = array0.map(function (_) { return _; });
+    _.assert(array2.equal(new Array([1, 3, 5, 7, 9, 11, 13])), "array2 should equal \"".concat([1, 3, 5, 7, 9, 11, 13], "\"."));
+    _.log("array2: ".concat(array2));
+    _.test('vector3 = array2.splice(0, 100)', function (_) {
+        var array2 = array0.map(function (_) { return _; });
+        var vector3 = array2.splice(0, 100);
+        _.log("array0: ".concat(array0));
+        _.log("array1: ".concat(array1));
+        _.log("array2: ".concat(array2));
+        _.log("vector3: ".concat(vector3));
+        _.assert(array2.equal(new Array([])), "array2 should equal \"".concat([], "\"."));
+        _.assert(vector3.equal(new Array([1, 3, 5, 7, 9, 11, 13])), "vector3 should equal \"".concat([1, 3, 5, 7, 9, 11, 13], "\"."));
+    });
+    array2 = array0.map(function (_) { return _; });
+    _.assert(array2.equal(new Array([1, 3, 5, 7, 9, 11, 13])), "array2 should equal \"".concat([1, 3, 5, 7, 9, 11, 13], "\"."));
+    _.log("array2: ".concat(array2));
+    _.test('vector3 = array2.splice(2, 100)', function (_) {
+        var array2 = array0.map(function (_) { return _; });
+        var vector3 = array2.splice(2, 100);
+        _.log("array0: ".concat(array0));
+        _.log("array1: ".concat(array1));
+        _.log("array2: ".concat(array2));
+        _.log("vector3: ".concat(vector3));
+        _.assert(array2.equal(new Array([1, 3])), "array2 should equal \"".concat([1, 3], "\"."));
+        _.assert(vector3.equal(new Array([5, 7, 9, 11, 13])), "vector3 should equal \"".concat([5, 7, 9, 11, 13], "\"."));
+    });
+    array2 = array0.map(function (_) { return _; });
+    _.assert(array2.equal(new Array([1, 3, 5, 7, 9, 11, 13])), "array2 should equal \"".concat([1, 3, 5, 7, 9, 11, 13], "\"."));
+    _.log("array2: ".concat(array2));
+    _.test('vector3 = array2.splice(2, 100, 100, 101, 200, 202)', function (_) {
+        var array2 = array0.map(function (_) { return _; });
+        var vector3 = array2.splice(2, 100, 100, 101, 200, 202);
+        _.log("array0: ".concat(array0));
+        _.log("array1: ".concat(array1));
+        _.log("array2: ".concat(array2));
+        _.log("vector3: ".concat(vector3));
+        _.assert(array2.equal(new Array([1, 3, 100, 101, 200, 202])), "array2 should equal \"".concat([1, 3, 100, 101, 200, 202], "\"."));
+        _.assert(vector3.equal(new Array([5, 7, 9, 11, 13])), "vector3 should equal \"".concat([5, 7, 9, 11, 13], "\"."));
+    });
+    array2 = array0.map(function (_) { return _; });
+    _.assert(array2.equal(new Array([1, 3, 5, 7, 9, 11, 13])), "array2 should equal \"".concat([1, 3, 5, 7, 9, 11, 13], "\"."));
+    _.log("array2: ".concat(array2));
+    _.test('vector3 = array2.splice(0, 0, 100, 101, 200, 202)', function (_) {
+        var array2 = array0.map(function (_) { return _; });
+        var vector3 = array2.splice(0, 0, 100, 101, 200, 202);
+        _.log("array0: ".concat(array0));
+        _.log("array1: ".concat(array1));
+        _.log("array2: ".concat(array2));
+        _.log("vector3: ".concat(vector3));
+        _.assert(array2.equal(new Array([100, 101, 200, 202, 1, 3, 5, 7, 9, 11, 13])), "array2 should equal \"".concat([100, 101, 200, 202, 1, 3, 5, 7, 9, 11, 13], "\"."));
+        _.assert(vector3.equal(new Array([])), "vector3 should equal \"".concat([], "\"."));
+    });
+    array2 = array0.map(function (_) { return _; });
+    _.assert(array2.equal(new Array([1, 3, 5, 7, 9, 11, 13])), "array2 should equal \"".concat([1, 3, 5, 7, 9, 11, 13], "\"."));
+    _.log("array2: ".concat(array2));
+    _.test('vector3 = array2.splice(1, 0, 100, 101, 200, 202)', function (_) {
+        var array2 = array0.map(function (_) { return _; });
+        var vector3 = array2.splice(1, 0, 100, 101, 200, 202);
+        _.log("array0: ".concat(array0));
+        _.log("array1: ".concat(array1));
+        _.log("array2: ".concat(array2));
+        _.log("vector3: ".concat(vector3));
+        _.assert(array2.equal(new Array([1, 100, 101, 200, 202, 3, 5, 7, 9, 11, 13])), "array2 should equal \"".concat([1, 100, 101, 200, 202, 3, 5, 7, 9, 11, 13], "\"."));
+        _.assert(vector3.equal(new Array([])), "vector3 should equal \"".concat([], "\"."));
+    });
+    array2 = array0.map(function (_) { return _; });
+    _.assert(array2.equal(new Array([1, 3, 5, 7, 9, 11, 13])), "array2 should equal \"".concat([1, 3, 5, 7, 9, 11, 13], "\"."));
+    _.log("array2: ".concat(array2));
+    _.test('vector3 = array2.splice(6, 0, 100, 101, 200, 202)', function (_) {
+        var array2 = array0.map(function (_) { return _; });
+        var vector3 = array2.splice(6, 0, 100, 101, 200, 202);
+        _.log("array0: ".concat(array0));
+        _.log("array1: ".concat(array1));
+        _.log("array2: ".concat(array2));
+        _.log("vector3: ".concat(vector3));
+        _.assert(array2.equal(new Array([1, 3, 5, 7, 9, 11, 100, 101, 200, 202, 13])), "array2 should equal \"".concat([1, 3, 5, 7, 9, 11, 100, 101, 200, 202, 13], "\"."));
+        _.assert(vector3.equal(new Array([])), "vector3 should equal \"".concat([], "\"."));
+    });
+    array2 = array0.map(function (_) { return _; });
+    _.assert(array2.equal(new Array([1, 3, 5, 7, 9, 11, 13])), "array2 should equal \"".concat([1, 3, 5, 7, 9, 11, 13], "\"."));
+    _.log("array2: ".concat(array2));
+    _.test('vector3 = array2.splice(6, 5, 100, 101, 200, 202)', function (_) {
+        var array2 = array0.map(function (_) { return _; });
+        var vector3 = array2.splice(6, 5, 100, 101, 200, 202);
+        _.log("array0: ".concat(array0));
+        _.log("array1: ".concat(array1));
+        _.log("array2: ".concat(array2));
+        _.log("vector3: ".concat(vector3));
+        _.assert(array2.equal(new Array([1, 3, 5, 7, 9, 11, 100, 101, 200, 202])), "array2 should equal \"".concat([1, 3, 5, 7, 9, 11, 100, 101, 200, 202], "\"."));
+        _.assert(vector3.equal(new Array([13])), "vector3 should equal \"".concat([13], "\"."));
+    });
+    array2 = array0.map(function (_) { return _; });
+    _.assert(array2.equal(new Array([1, 3, 5, 7, 9, 11, 13])), "array2 should equal \"".concat([1, 3, 5, 7, 9, 11, 13], "\"."));
+    _.log("array2: ".concat(array2));
+    _.test('vector3 = array2.splice(5, 5, 100, 101, 200, 202)', function (_) {
+        var array2 = array0.map(function (_) { return _; });
+        var vector3 = array2.splice(5, 5, 100, 101, 200, 202);
+        _.log("array0: ".concat(array0));
+        _.log("array1: ".concat(array1));
+        _.log("array2: ".concat(array2));
+        _.log("vector3: ".concat(vector3));
+        _.assert(array2.equal(new Array([1, 3, 5, 7, 9, 100, 101, 200, 202])), "array2 should equal \"".concat([1, 3, 5, 7, 9, 100, 101, 200, 202], "\"."));
+        _.assert(vector3.equal(new Array([11, 13])), "vector3 should equal \"".concat([11, 13], "\"."));
+    });
+    array2 = array0.map(function (_) { return _; });
+    _.assert(array2.equal(new Array([1, 3, 5, 7, 9, 11, 13])), "array2 should equal \"".concat([1, 3, 5, 7, 9, 11, 13], "\"."));
+    _.log("array2: ".concat(array2));
+    _.test('vector3 = array2.splice(100, 0, 100, 101, 200, 202)', function (_) {
+        var array2 = array0.map(function (_) { return _; });
+        var vector3 = array2.splice(100, 0, 100, 101, 200, 202);
+        _.log("array0: ".concat(array0));
+        _.log("array1: ".concat(array1));
+        _.log("array2: ".concat(array2));
+        _.log("vector3: ".concat(vector3));
+        _.assert(array2.equal(new Array([1, 3, 5, 7, 9, 11, 13, 100, 101, 200, 202])), "array2 should equal \"".concat([1, 3, 5, 7, 9, 11, 13, 100, 101, 200, 202], "\"."));
+        _.assert(vector3.equal(new Array([])), "vector3 should equal \"".concat([], "\"."));
+    });
+    array2 = array0.map(function (_) { return _; });
+    _.assert(array2.equal(new Array([1, 3, 5, 7, 9, 11, 13])), "array2 should equal \"".concat([1, 3, 5, 7, 9, 11, 13], "\"."));
+    _.log("array2: ".concat(array2));
+    _.test('array2.reverse()', function (_) {
+        var array2 = array0.map(function (_) { return _; });
+        array2.reverse();
+        _.log("array0: ".concat(array0));
+        _.log("array1: ".concat(array1));
+        _.log("array2: ".concat(array2));
+        _.assert(array2.equal(new Array([13, 11, 9, 7, 5, 3, 1])), "array2 should equal \"".concat([13, 11, 9, 7, 5, 3, 1], "\"."));
+    });
+    array2 = array0.map(function (_) { return _; });
+    _.assert(array2.equal(new Array([1, 3, 5, 7, 9, 11, 13])), "array2 should equal \"".concat([1, 3, 5, 7, 9, 11, 13], "\"."));
+    _.log("array2: ".concat(array2));
+    _.test('array2.shiftN(3)', function (_) {
+        var array2 = array0.map(function (_) { return _; });
+        var shiftedArray = array2.shiftN(3);
+        _.log("array0: ".concat(array0));
+        _.log("array1: ".concat(array1));
+        _.log("array2: ".concat(array2));
+        _.log("shiftedArray: ".concat(shiftedArray));
+        _.assert(array2.equal(new Array([7, 9, 11, 13])), "array2 should equal \"".concat([7, 9, 11, 13], "\"."));
+    });
+    array2 = array0.map(function (_) { return _; });
+    _.assert(array2.equal(new Array([1, 3, 5, 7, 9, 11, 13])), "array2 should equal \"".concat([1, 3, 5, 7, 9, 11, 13], "\"."));
+    _.log("array2: ".concat(array2));
+    _.test('array2.shiftN(-3)', function (_) {
+        var array2 = array0.map(function (_) { return _; });
+        var shiftedArray = array2.shiftN(-3);
+        _.log("array0: ".concat(array0));
+        _.log("array1: ".concat(array1));
+        _.log("array2: ".concat(array2));
+        _.log("shiftedArray: ".concat(shiftedArray));
+        _.assert(array2.equal(new Array([1, 3, 5, 7])), "array2 should equal \"".concat([1, 3, 5, 7], "\"."));
+    });
+});

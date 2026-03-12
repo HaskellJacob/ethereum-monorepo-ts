@@ -1,0 +1,1 @@
+[{"inputs":[{"internalType":"string","name":"_jsonKvps","type":"string"}],"stateMutability":"nonpayable","type":"constructor"},{"inputs":[],"name":"getKvps","outputs":[{"internalType":"string","name":"","type":"string"}],"stateMutability":"view","type":"function"}]

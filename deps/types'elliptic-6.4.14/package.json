@@ -1,0 +1,15 @@
+{
+  "name": "@types/elliptic",
+  "version": "6.4.14",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/elliptic": "6.4.14"
+  }
+}

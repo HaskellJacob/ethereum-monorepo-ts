@@ -1,0 +1,14 @@
+{
+  "name": "ethereum",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "src": "rimraf \"node_modules/@app/this\" && mklink /J \"node_modules/@app/this\" \"src\"",
+    "dist": "rimraf \"node_modules/@app/this\" && mklink /J \"node_modules/@app/this\" \"dist\"",
+    "typechain": "npx typechain --target ethers-v5 --outDir \"tmp/src\" \"tmp/abi/*.abi\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

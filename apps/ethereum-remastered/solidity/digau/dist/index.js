@@ -1,0 +1,11 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.UpgradeabilityProxy__factory = exports.Proxy__factory = exports.DIGauImplementationV2__factory = exports.AdminUpgradeabilityProxy__factory = void 0;
+var AdminUpgradeabilityProxy__factory_1 = require("./factories/AdminUpgradeabilityProxy__factory");
+Object.defineProperty(exports, "AdminUpgradeabilityProxy__factory", { enumerable: true, get: function () { return AdminUpgradeabilityProxy__factory_1.AdminUpgradeabilityProxy__factory; } });
+var DIGauImplementationV2__factory_1 = require("./factories/DIGauImplementationV2__factory");
+Object.defineProperty(exports, "DIGauImplementationV2__factory", { enumerable: true, get: function () { return DIGauImplementationV2__factory_1.DIGauImplementationV2__factory; } });
+var Proxy__factory_1 = require("./factories/Proxy__factory");
+Object.defineProperty(exports, "Proxy__factory", { enumerable: true, get: function () { return Proxy__factory_1.Proxy__factory; } });
+var UpgradeabilityProxy__factory_1 = require("./factories/UpgradeabilityProxy__factory");
+Object.defineProperty(exports, "UpgradeabilityProxy__factory", { enumerable: true, get: function () { return UpgradeabilityProxy__factory_1.UpgradeabilityProxy__factory; } });

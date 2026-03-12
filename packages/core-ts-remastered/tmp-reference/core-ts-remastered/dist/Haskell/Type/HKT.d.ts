@@ -1,0 +1,10 @@
+import 'lib/Haskell/Type/Data/Bool/HKT';
+import 'lib/Haskell/Type/Data/Function/HKT';
+import 'lib/Haskell/Type/Data/Int/HKT';
+import 'lib/Haskell/Type/Data/Maybe/HKT';
+import 'lib/Haskell/Type/Data/Monoid/Endo/HKT';
+import 'lib/Haskell/Type/Data/Monoid/Dual/HKT';
+import 'lib/Haskell/Type/Data/Ordering/HKT';
+import 'lib/Haskell/Type/Data/String/HKT';
+import 'lib/Haskell/Type/Data/Tuple/HKT';
+import 'lib/Haskell/Type/Data/UnionString/HKT';

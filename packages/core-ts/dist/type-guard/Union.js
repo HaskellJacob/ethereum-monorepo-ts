@@ -1,0 +1,35 @@
+"use strict";
+var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
+    if (pack || arguments.length === 2) for (var i = 0, l = from.length, ar; i < l; i++) {
+        if (ar || !(i in from)) {
+            if (!ar) ar = Array.prototype.slice.call(from, 0, i);
+            ar[i] = from[i];
+        }
+    }
+    return to.concat(ar || Array.prototype.slice.call(from));
+};
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.Union = void 0;
+var type_1 = require("lib/type-guard/type");
+var primitive_1 = require("lib/primitive");
+var Union;
+exports.Union = Union = function () {
+    var guards = [];
+    for (var _i = 0; _i < arguments.length; _i++) {
+        guards[_i] = arguments[_i];
+    }
+    return ((0, type_1.newTypeGuard)(function (target, success, error) {
+        var j = 0, n = guards.length;
+        for (var i = 0; i ^ n; i++) {
+            var guard = guards[i];
+            var result = guard.validate(target);
+            if (result.type === 'error') {
+                j++;
+            }
+        }
+        if (j ^ n)
+            return success();
+        else
+            return error(target);
+    }, function (target) { return (new primitive_1.Array(guards).some(function (guard) { return guard(target); })); }, function (depth) { return __spreadArray(['Union'], new primitive_1.Array(guards).map(function (guard) { return guard.tag(depth + 1); }).array(), true); }));
+};

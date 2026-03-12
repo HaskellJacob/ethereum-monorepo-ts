@@ -1,0 +1,12 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+require("lib/Haskell/Type/Data/Bool/HKT");
+require("lib/Haskell/Type/Data/Function/HKT");
+require("lib/Haskell/Type/Data/Int/HKT");
+require("lib/Haskell/Type/Data/Maybe/HKT");
+require("lib/Haskell/Type/Data/Monoid/Endo/HKT");
+require("lib/Haskell/Type/Data/Monoid/Dual/HKT");
+require("lib/Haskell/Type/Data/Ordering/HKT");
+require("lib/Haskell/Type/Data/String/HKT");
+require("lib/Haskell/Type/Data/Tuple/HKT");
+require("lib/Haskell/Type/Data/UnionString/HKT");

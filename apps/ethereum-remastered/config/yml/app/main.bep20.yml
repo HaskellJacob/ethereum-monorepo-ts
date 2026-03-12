@@ -1,0 +1,43 @@
+nonce: ea5bcc9944f87ed24414efae83958e014a85a7cc76a945e3
+secretKey: 32bytes
+jsonRpcProviderUrl: https://bsc-pokt.nodies.app
+jsonRpcProviderUrls:
+  - https://bscrpc.com
+  - https://rpc.ankr.com/bsc
+  - https://bsc-pokt.nodies.app
+privateKeyOperator: 48bytes
+nonceExpiryTime: 10000
+pollGasPricePeriod: 10000
+deployExpiryTime: 600000
+deployGasLimit: 200000
+tokenDecimals: 6
+addressToken: "0x55d398326f99059fF775485246999027B3197955"
+addressController: "0x84bB91643c4DDb6CC59a5BC9BC2347EB5e31BB17"
+privateKeyWallet: 48bytes
+entropy: 32bytes
+signingKey: any
+httpBasePath: /bep20/api
+port: 8080
+cache:
+  block: 40000293
+  blockStep: 20
+apex:
+  ws:
+    gatewayUrl: wss://apifirstbullionprod.alphapoint.com:456/WSAdminGateway
+    auth:
+      apiKey: 74499c74599f60cea026535050fe03b9
+      signature: b6a669c4ef7c7a49dd8c061effd04d27df2ec95e10aa12793e739bb8bc50a617
+      userId: "12"
+      nonce: "60"
+  wsPublic:
+    gatewayUrl: wss://apifirstbullionprod.alphapoint.com:10443/WSGateway/
+    auths:
+      - apiKey: 6a2fcba48ae327a8c4b4faabc32f7116
+        signature: 97efcfce2d3e16b297fcd7cd53a6cc2c6439e69373a5c5fe324d15a3de7ea6cf
+        userId: "17"
+        nonce: "1777357124"
+  ProductId: 12
+  AccountProviderId: 24
+  TicketStep: 50
+  FindTicketPeriod: 10000
+  MinTicketNumber: 1100
